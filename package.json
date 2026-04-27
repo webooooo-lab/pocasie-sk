@@ -1,0 +1,12 @@
+{
+  "name": "pocasie-sk-netlify",
+  "version": "1.0.0",
+  "description": "Pocasie SK - automaticky generovany obsahovy web pre Netlify",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@netlify/blobs": "^8.1.0"
+  }
+}

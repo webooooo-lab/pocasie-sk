@@ -1,0 +1,5 @@
+# Fallback (netlify.toml ma prednost, toto je len pre istotu)
+/                                /.netlify/functions/index   200
+/clanok/*                        /.netlify/functions/clanok?slug=:splat   200
+/admin                           /.netlify/functions/admin   200
+/sitemap.xml                     /.netlify/functions/sitemap   200
